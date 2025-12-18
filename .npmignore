@@ -1,0 +1,15 @@
+src/
+tests/
+examples/
+coverage/
+*.test.ts
+*.spec.ts
+tsconfig.json
+jest.config.js
+.github/
+.vscode/
+.idea/
+*.log
+.env
+.DS_Store
+
